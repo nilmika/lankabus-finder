@@ -1,0 +1,3 @@
+backend/config/config.local.php
+*.sql.gz
+.DS_Store

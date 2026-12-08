@@ -2,7 +2,6 @@
 
 A PHP & MySQL web application for finding bus routes and timetables in Sri Lanka. Commuters search by origin and destination, and the data stays accurate through community suggestions that an administrator reviews and approves.
 
-> Web Programming (BSIT21054) · Assignment 1 · BCI Campus
 
 ## Features
 

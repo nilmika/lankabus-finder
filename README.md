@@ -2,7 +2,6 @@
 
 A PHP & MySQL web application for finding bus routes and timetables in Sri Lanka. Commuters search by origin and destination, and the data stays accurate through community suggestions that an administrator reviews and approves.
 
-> Web Programming (BSIT21054) · Assignment 1 · BCI Campus
 
 ## Features
 
@@ -89,7 +88,7 @@ erDiagram
 
 ## Getting started (XAMPP)
 
-1. Copy the project folder to `C:\xampp\htdocs\` (the folder name must match `base_url` in `backend/config/config.php`; rename it or set `base_url` in `backend/config/config.local.php`).
+1. Copy the project folder to `C:\xampp\htdocs\` (any folder name works; the site URL is detected automatically).
 2. Start **Apache** and **MySQL** in the XAMPP control panel.
 3. In phpMyAdmin, import `backend/sql/schema.sql`, then `backend/sql/seed.sql`.
 4. Open `http://localhost/lankabus-finder/`.
@@ -97,7 +96,7 @@ erDiagram
 To use a different database user or password, create `backend/config/config.local.php` (git-ignored):
 
 ```php
-<?php return ['db' => ['user' => 'root', 'pass' => ''], 'base_url' => '/lankabus-finder'];
+<?php return ['db' => ['user' => 'root', 'pass' => '']];
 ```
 
 ### Demo accounts (local only)

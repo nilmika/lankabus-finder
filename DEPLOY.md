@@ -12,7 +12,6 @@ Import `backend/sql/schema.sql` then `backend/sql/seed.sql`, open `http://localh
    ```php
    <?php return [
      'db' => ['host' => 'localhost', 'name' => 'cpuser_lankabus', 'user' => 'cpuser_lb', 'pass' => 'STRONG-PASSWORD'],
-     'base_url' => '/lankabus-finder',      // '' if the site is the domain root
      'debug' => false,
    ];
    ```

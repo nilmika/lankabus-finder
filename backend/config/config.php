@@ -9,7 +9,7 @@ return [
         'pass' => '',
         'charset' => 'utf8mb4',
     ],
-    'base_url' => '/lankabus',
+    'base_url' => 'auto',
     'timezone' => 'Asia/Colombo',
     'max_suggestions_per_hour' => 5,
     'max_login_failures' => 5,

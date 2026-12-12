@@ -7,9 +7,27 @@ function e($v): string
     return htmlspecialchars((string)$v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+// URL path of the project folder, detected from the request ('auto'), or set in config.local.php
+function base_url(): string
+{
+    static $base = null;
+    if ($base === null) {
+        $cfg = cfg('base_url');
+        if ($cfg !== null && $cfg !== 'auto') {
+            $base = rtrim((string)$cfg, '/');
+        } else {
+            $script = $_SERVER['SCRIPT_NAME'] ?? '';
+            $cut = strpos($script, '/frontend/');
+            if ($cut === false) $cut = strpos($script, '/backend/');
+            $base = $cut !== false ? substr($script, 0, $cut) : rtrim(str_replace('\\', '/', dirname($script)), '/');
+        }
+    }
+    return $base;
+}
+
 function url(string $path = ''): string
 {
-    return rtrim((string)cfg('base_url'), '/') . '/' . ltrim($path, '/');
+    return base_url() . '/' . ltrim($path, '/');
 }
 
 function redirect(string $path): never
